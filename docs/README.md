@@ -97,7 +97,7 @@ computer using SSH key authentication.
 Both my public SSH key and the instructor's
 student-key.pub are authorized through GCP VM metadata.
 
-- [SSH Verification Issue #5](https://github.com/jajuansteward/shell-charlie-game/issues/5)
+- [SSH Verification Issue #5](https://github.com/jajuansteward/shell-charlie-game/issues/#5)
 
 
 
