@@ -85,3 +85,20 @@ This Shell Charlie Game application is deployed to a Google Cloud Compute Engine
 The application is cloned from GitHub into `~/app` and its files are copied into `/var/www/html` for Nginx to serve.
 
 
+
+
+
+
+## SSH Access Verification
+
+I successfully connected to my GCP VM from my local
+computer using SSH key authentication.
+
+Both my public SSH key and the instructor's
+student-key.pub are authorized through GCP VM metadata.
+
+- [SSH Verification Issue #X](https://github.com/username/reponame/issues/X)
+
+
+
+
