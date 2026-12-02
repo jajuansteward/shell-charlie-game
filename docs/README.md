@@ -66,3 +66,22 @@ document.querySelectorAll(".shell").forEach((shell, index) => {
         shell.innerHTML = "🥥<br>" + (index + 1);
         shell.style.backgroundColor = "";
 ```
+
+
+
+## ECHO Deployment
+
+### Application Links
+
+- GitHub Repo: https://github.com/jajuansteward/shell-charlie-game
+- GitHub Pages: https://jajuansteward.github.io/shell-charlie-game/
+- GCP Deployment: https://jajuansteward.barrycumbie.com
+- GCP External IP: 34.72.193.41
+
+### Deployment Summary
+
+This Shell Charlie Game application is deployed to a Google Cloud Compute Engine VM running Debian Linux and Nginx.
+
+The application is cloned from GitHub into `~/app` and its files are copied into `/var/www/html` for Nginx to serve.
+
+
